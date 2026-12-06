@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Panel | SafeRoute</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <nav>
+    <a href="index.html" class="brand">SafeRoute AI</a>
+    <div class="nav-links">
+      <a href="index.html">Search</a>
+      <a href="dashboard.html">Risk Dashboard</a>
+      <a href="trips.html">Travel Plans</a>
+      <a href="alerts.html">Alerts</a>
+      <a href="history.html">Risk History</a>
+      <a href="admin.html" class="active">Admin Panel</a>
+      <a href="login.html">Login</a>
+    </div>
+  </nav>
+
+  <main>
+    <h1>Admin Risk Monitoring & Alert Broadcast</h1>
+    <div class="grid" style="margin-bottom: 2rem;">
+      <div class="card"><h3>Monitored Cities</h3><p style="font-size: 1.8rem; font-weight: 700;">142</p></div>
+      <div class="card"><h3>Active Subscribers</h3><p style="font-size: 1.8rem; font-weight: 700;">1,280</p></div>
+      <div class="card"><h3>Alert Delivery Rate</h3><p style="font-size: 1.8rem; font-weight: 700; color: var(--low);">99.4%</p></div>
+    </div>
+
+    <div class="card">
+      <h3>Publish Manual Risk Alert</h3>
+      <form id="adminAlertForm" style="margin-top: 1rem;">
+        <div class="grid">
+          <div class="form-group">
+            <label>Destination</label>
+            <input type="text" id="adminDest" placeholder="e.g., Tokyo" required />
+          </div>
+          <div class="form-group">
+            <label>Risk Category</label>
+            <select id="adminCat">
+              <option value="Weather">Weather</option>
+              <option value="Health">Health</option>
+              <option value="Political">Political</option>
+              <option value="Natural Disaster">Natural Disaster</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Severity Level</label>
+            <select id="adminSev">
+              <option value="Low">Low</option>
+              <option value="Moderate">Moderate</option>
+              <option value="High">High</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Alert Advisory Description</label>
+          <textarea id="adminDesc" rows="2" placeholder="Enter advisory details..." required></textarea>
+        </div>
+        <button type="submit">Broadcast Live Alert</button>
+      </form>
+    </div>
+
+    <h2 style="margin-top: 2rem;">Published Manual Overrides</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>Destination</th>
+          <th>Category</th>
+          <th>Severity</th>
+          <th>Description</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody id="adminAlertsList"></tbody>
+    </table>
+  </main>
+
+  <footer>Travel Safety Risk Prediction System — Admin Console</footer>
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

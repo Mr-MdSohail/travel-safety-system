@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Risk Dashboard | SafeRoute</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <nav>
+    <a href="index.html" class="brand">SafeRoute AI</a>
+    <div class="nav-links">
+      <a href="index.html">Search</a>
+      <a href="dashboard.html" class="active">Risk Dashboard</a>
+      <a href="trips.html">Travel Plans</a>
+      <a href="alerts.html">Alerts</a>
+      <a href="history.html">Risk History</a>
+      <a href="admin.html">Admin Panel</a>
+      <a href="login.html">Login</a>
+    </div>
+  </nav>
+
+  <main>
+    <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem; margin-bottom: 1.5rem;">
+      <h1>Destination Safety Dashboard</h1>
+      <form class="search-box" style="margin: 0;" onsubmit="handleSearch(event)">
+        <input type="text" id="searchInput" placeholder="Search another city..." required />
+        <button type="submit">Update</button>
+      </form>
+    </div>
+
+    <div id="dashboardContent">
+      <p style="color: var(--muted);">Loading live risk intelligence...</p>
+    </div>
+  </main>
+
+  <footer>Travel Safety Risk Prediction System — Live Weather Powered by Open-Meteo</footer>
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

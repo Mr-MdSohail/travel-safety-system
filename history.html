@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Risk History | SafeRoute</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <nav>
+    <a href="index.html" class="brand">SafeRoute AI</a>
+    <div class="nav-links">
+      <a href="index.html">Search</a>
+      <a href="dashboard.html">Risk Dashboard</a>
+      <a href="trips.html">Travel Plans</a>
+      <a href="alerts.html">Alerts</a>
+      <a href="history.html" class="active">Risk History</a>
+      <a href="admin.html">Admin Panel</a>
+      <a href="login.html">Login</a>
+    </div>
+  </nav>
+
+  <main>
+    <h1>Historical Safety & Incident Logs</h1>
+    <p style="color: var(--muted);">Archived risk advisories across monitored destinations for trend evaluation.</p>
+    <table>
+      <thead>
+        <tr>
+          <th>Date</th>
+          <th>Destination</th>
+          <th>Category</th>
+          <th>Severity</th>
+          <th>Incident Summary</th>
+        </tr>
+      </thead>
+      <tbody id="historyBody"></tbody>
+    </table>
+  </main>
+
+  <footer>Travel Safety Risk Prediction System</footer>
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

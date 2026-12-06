@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alerts & Notifications | SafeRoute</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <nav>
+    <a href="index.html" class="brand">SafeRoute AI</a>
+    <div class="nav-links">
+      <a href="index.html">Search</a>
+      <a href="dashboard.html">Risk Dashboard</a>
+      <a href="trips.html">Travel Plans</a>
+      <a href="alerts.html" class="active">Alerts</a>
+      <a href="history.html">Risk History</a>
+      <a href="admin.html">Admin Panel</a>
+      <a href="login.html">Login</a>
+    </div>
+  </nav>
+
+  <main>
+    <h1>Real-Time Risk Alerts & Notification Settings</h1>
+    <div class="grid">
+      <div>
+        <h2>Live Alert Feed</h2>
+        <div id="alertFeed" style="margin-top: 1rem;"></div>
+      </div>
+      <div>
+        <h2>Notification Preferences</h2>
+        <form id="alertSubForm" class="card" style="margin-top: 1rem;">
+          <div class="form-group">
+            <label>Subscriber Email</label>
+            <input type="email" placeholder="traveler@example.com" required />
+          </div>
+          <div class="checklist-item">
+            <input type="checkbox" checked /> <span>Severe Weather Warnings</span>
+          </div>
+          <div class="checklist-item">
+            <input type="checkbox" checked /> <span>Health & Outbreak Advisories</span>
+          </div>
+          <div class="checklist-item">
+            <input type="checkbox" checked /> <span>Political & Transit Disruptions</span>
+          </div>
+          <div class="checklist-item">
+            <input type="checkbox" checked /> <span>48-Hour Pre-Travel Safety Briefing</span>
+          </div>
+          <button type="submit" style="margin-top: 1rem; width: 100%;">Update Subscriptions</button>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <footer>Travel Safety Risk Prediction System</footer>
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

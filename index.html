@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SafeRoute | Travel Safety Risk Prediction System</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <nav>
+    <a href="index.html" class="brand">SafeRoute AI</a>
+    <div class="nav-links">
+      <a href="index.html" class="active">Search</a>
+      <a href="dashboard.html">Risk Dashboard</a>
+      <a href="trips.html">Travel Plans</a>
+      <a href="alerts.html">Alerts</a>
+      <a href="history.html">Risk History</a>
+      <a href="admin.html">Admin Panel</a>
+      <a href="login.html">Login</a>
+    </div>
+  </nav>
+
+  <main>
+    <section class="hero">
+      <h1>Centralized Travel Safety & Risk Intelligence</h1>
+      <p>Evaluate real-time weather conditions, health advisories, and regional safety scores before you travel.</p>
+      <form class="search-box" onsubmit="handleSearch(event)">
+        <input type="text" id="searchInput" placeholder="Enter city (e.g., Tokyo, London, Mumbai, Cairo)..." required />
+        <button type="submit">Analyze Risk</button>
+      </form>
+    </section>
+
+    <h2>Monitored Global Destinations</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Tokyo, Japan <span class="badge badge-low">Low Risk</span></h3>
+        <p style="color: var(--muted);">Safety Score: 92/100. Live weather & seismic monitoring active.</p>
+        <button style="margin-top: 1rem;" onclick="localStorage.setItem('selectedCity','tokyo'); location.href='dashboard.html'">View Report</button>
+      </div>
+      <div class="card">
+        <h3>Mumbai, India <span class="badge badge-mod">Moderate</span></h3>
+        <p style="color: var(--muted);">Safety Score: 74/100. Coastal wind & health hygiene advisories active.</p>
+        <button style="margin-top: 1rem;" onclick="localStorage.setItem('selectedCity','mumbai'); location.href='dashboard.html'">View Report</button>
+      </div>
+      <div class="card">
+        <h3>Cairo, Egypt <span class="badge badge-high">High Risk</span></h3>
+        <p style="color: var(--muted);">Safety Score: 58/100. Regional security & heat advisories active.</p>
+        <button style="margin-top: 1rem;" onclick="localStorage.setItem('selectedCity','cairo'); location.href='dashboard.html'">View Report</button>
+      </div>
+    </div>
+  </main>
+
+  <footer>Travel Safety Risk Prediction System — Built for Safe Global Travel</footer>
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
